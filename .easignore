@@ -1,0 +1,19 @@
+# EAS Build upload exclusions (see https://docs.expo.dev/build-reference/easignore/)
+# EAS also respects .gitignore. Gitignored files are not uploaded unless provided
+# as EAS file environment variables (e.g. GOOGLE_SERVICES_JSON).
+
+.env
+.env.*
+!.env.example
+
+# Firebase service account private keys (never upload to EAS or commit)
+*-firebase-adminsdk-*.json
+
+# Local / editor
+.cursor/
+.vscode/
+*.plan.md
+
+# Docs and scripts not needed for native build
+README.md
+scripts/
